@@ -1,16 +1,54 @@
-# React + Vite
+# Firebase Auth and Student Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Sign up, verify your email with a one-time code, then manage student records.
 
-Currently, two official plugins are available:
+![Stack](https://img.shields.io/badge/Built_with-React-61DAFB?style=for-the-badge)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Preview
 
-## React Compiler
+![Firebase Auth and Student Manager hero section](docs/hero.jpg)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## About
 
-## Expanding the ESLint configuration
+A full-stack practice project covering authentication and create, read, update and delete operations.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- Email and password sign up and login
+- Email verification with a one-time code sent through Resend
+- Add, edit, list and delete students in Firestore
+- Express API under `/api/students` and `/api/auth`
+
+## Tech stack
+
+React · Vite · Express · Firebase Auth · Firestore · Resend
+
+## Run it locally
+
+Requires Node.js 20 or newer.
+
+```bash
+git clone https://github.com/prasadshreenidhi11-source/Firebase-demo.git
+cd Firebase-demo
+npm install
+node server.js   # API
+npm run dev      # website, in a second terminal
+```
+
+Then open http://localhost:5173.
+
+## Environment variables
+
+Create a `.env` file with:
+
+```ini
+RESEND_API_KEY=
+```
+
+## Note
+
+You need your own Firebase project and service account credentials. Keep them in environment variables, never in the repository.
+
+## Author
+
+**Shreenidhi Prasad** · [GitHub](https://github.com/prasadshreenidhi11-source)
